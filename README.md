@@ -1,4 +1,4 @@
-> **This repository has moved** to <https://github.com/joachimagostain/project-sentinel-x>, live at <https://joachimcybersecurity.netlify.app>. This copy is archived (read-only) and its old site forwards to the new one.
+> **This repository has moved** to <https://github.com/joachimagostain/project-sentinel-x>, live at <https://joachimcybersecurity.netlify.app>. This copy is archived (read-only). Its old site, <https://joachimcybersec-project.netlify.app>, is frozen at v1.2.0 and no longer updated.
 
 # JOACHIM'S SENTINEL X
 
