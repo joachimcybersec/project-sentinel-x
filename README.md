@@ -1,3 +1,5 @@
+> **This repository has moved** to <https://github.com/joachimagostain/project-sentinel-x>, live at <https://joachimcybersecurity.netlify.app>. This copy is archived (read-only) and its old site forwards to the new one.
+
 # JOACHIM'S SENTINEL X
 
 **Cybersecurity Intelligence & Security Operations Platform** — *Detect. Investigate. Understand. Defend.*
